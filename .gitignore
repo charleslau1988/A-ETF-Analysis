@@ -1,0 +1,29 @@
+# 环境配置
+.env
+
+# 数据库
+data/*.db
+
+# 日志
+logs/
+!logs/.gitkeep
+
+# 输出报告
+output/reports/
+!output/reports/.gitkeep
+output/csv/
+!output/csv/.gitkeep
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+Thumbs.db
+.DS_Store
